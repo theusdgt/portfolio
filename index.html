@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title data-i18n="pageTitle">Matheus | Criador & Desenvolvedor de Aplicações Web</title>
+
+  <meta name="description" content="Portfólio de Matheus - Criador e desenvolvedor de aplicações web, SaaS e produtos digitais modernos. Projeto: FinanceFlow." />
+  <meta name="keywords" content="Matheus, Desenvolvedor Web, SaaS, FinanceFlow, Next.js, React, TypeScript, Tailwind CSS, Prisma, Supabase" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Estilos principais -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- Topbar / Header Navigation -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#inicio">
+        <span class="brand__name" data-i18n="brandName1">MATHEUS</span>
+        <span class="brand__silva" data-i18n="brandNameSilva">SILVA</span>
+        <span class="brand__tag">&lt;/dev&gt;</span>
+      </a>
+
+      <nav class="nav">
+        <a class="nav__link is-active" href="#inicio" data-i18n="navHome">Início</a>
+        <a class="nav__link" href="#sobre" data-i18n="navAbout">Sobre Mim</a>
+        <a class="nav__link" href="#projetos" data-i18n="navProjects">Meu Projeto</a>
+        <a class="nav__link" href="#feedback" data-i18n="navFeedback">Feedback</a>
+        <a class="nav__link" href="#contato" data-i18n="navContact">Entre em Contato</a>
+      </nav>
+
+      <div class="actions">
+        <!-- Switcher de Idioma PT / EN -->
+        <button class="icon-btn" id="btnLang" type="button" aria-label="Alterar Idioma">
+          <span class="lang-text" id="langLabel">EN</span>
+        </button>
+
+        <!-- Botão Menu Mobile -->
+        <button class="menu-btn" id="btnMenu" type="button" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Drawer Mobile -->
+    <div class="mobile" id="mobileMenu">
+      <a class="mobile__link" href="#inicio" data-i18n="navHome">Início</a>
+      <a class="mobile__link" href="#sobre" data-i18n="navAbout">Sobre Mim</a>
+      <a class="mobile__link" href="#projetos" data-i18n="navProjects">Meu Projeto</a>
+      <a class="mobile__link" href="#feedback" data-i18n="navFeedback">Feedback</a>
+      <a class="mobile__link" href="#contato" data-i18n="navContact">Entre em Contato</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="inicio" class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <span class="badge" data-i18n="heroGreeting">Olá, eu sou o</span>
+        <h1 class="hero__title">
+          <span class="hero__role" data-i18n="heroRole">Matheus Silva</span>
+        </h1>
+        <h2 class="hero__subtitle" data-i18n="heroSubRole">Criador & Desenvolvedor de Aplicações Web</h2>
+
+        <p class="hero__desc" data-i18n="heroBio">
+          Focado na criação de produtos digitais modernos, funcionais e pensados para resolver problemas reais. Do conceito e design até ao desenvolvimento completo de SaaS e aplicações web.
+        </p>
+
+        <div class="hero__buttons">
+          <a class="btn btn--primary" href="#projetos">
+            <span data-i18n="heroBtnProjects">Ver Projeto</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <a class="btn btn--outline" id="heroWhatsappBtn" href="https://wa.me/351924254016" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 11.9A8.5 8.5 0 115.3 6.8 8.4 8.4 0 0120.5 11.9Zm-8.5-7a7 7 0 00-6 10.7L5.2 19l3.5-.8A7 7 0 1012 4.9Zm4.1 10.2c-.2.6-1.1 1.1-1.6 1.2-.4.1-.8.1-1.3 0-1.2-.3-2.6-1.1-3.8-2.3-1.2-1.2-2-2.6-2.3-3.8-.1-.5-.1-.9 0-1.3.1-.5.6-1.4 1.2-1.6.2-.1.4 0 .5.1l.9 2c.1.2.1.4 0 .6l-.4.5c-.1.2-.1.4 0 .6.3.6.9 1.4 1.6 2.1.7.7 1.5 1.3 2.1 1.6.2.1.4.1.6 0l.5-.4c.2-.1.4-.1.6 0l2 .9c.1.1.2.3.1.5Z"/></svg>
+            <span data-i18n="heroBtnContact">WhatsApp / Contato</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__photo">
+        <div class="avatar">
+          <img id="avatarImg" src="assets/images/matheus-silva.png" alt="Foto de Matheus Silva" />
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-down" href="#sobre" aria-label="Descer para Sobre Mim">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 16.5 5.5 10l1.4-1.4L12 13.7l5.1-5.1L18.5 10 12 16.5Z"/>
+      </svg>
+    </a>
+  </main>
+
+  <!-- Section Sobre Mim -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <h2 class="section__title" data-i18n="aboutTitle">Sobre Mim</h2>
+      <p class="section__subtitle" data-i18n="aboutSubtitle">Conheça a minha visão sobre criação de produtos digitais e o meu stack</p>
+
+      <div class="about">
+        <!-- Lado Esquerdo (Biografia do Matheus) -->
+        <div class="about__left card">
+          <p class="about-bio-text" data-i18n="aboutText1">
+            Sou o Matheus, criador e desenvolvedor de aplicações web focado na construção de produtos digitais modernos, funcionais e orientados a resolver problemas reais.
+          </p>
+          <p class="about-bio-text" data-i18n="aboutText2">
+            Atuo no desenvolvimento de soluções completas — do conceito e design de interface até à implementação de arquiteturas escaláveis, sistemas de autenticação e bases de dados.
+          </p>
+          <div class="about-bio-highlight" data-i18n="aboutHighlight">
+            Tenho especial foco no desenvolvimento de <strong>SaaS</strong>. O meu principal projeto é o <strong>FinanceFlow</strong>, um microSaaS de gestão financeira projetado para transformar uma ideia num produto digital real e escalável.
+          </div>
+        </div>
+
+        <!-- Lado Direito (Tecnologias & Ferramentas) -->
+        <div class="about__right card">
+          <h3 class="mini-title" data-i18n="aboutSkillsTitle">Tecnologias & Ferramentas</h3>
+          <div id="skillsContainer">
+            <!-- Renderizado dinamicamente pelo JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Meu Projeto (FinanceFlow) -->
+  <section id="projetos" class="section">
+    <div class="container">
+      <h2 class="section__title" data-i18n="projectsTitle">Meu Projeto</h2>
+      <p class="section__subtitle" data-i18n="projectsSubtitle">MicroSaaS de Gestão Financeira e produto digital desenvolvido</p>
+
+      <!-- Card Único do FinanceFlow com a Imagem Principal Inicial -->
+      <div class="card featured-project" id="mainProjectCard">
+        <div class="featured-project__grid">
+          <div class="featured-project__img">
+            <img id="featuredImg" src="assets/images/financeflow.png" alt="Dashboard do FinanceFlow" />
+          </div>
+          <div class="featured-project__content">
+            <h3 class="featured-project__title" id="featuredTitle">FinanceFlow</h3>
+            <p class="featured-project__subtitle" id="featuredSubtitle">MicroSaaS de gestão financeira</p>
+            <p class="featured-project__desc" id="featuredDesc">
+              Uma plataforma criada para ajudar utilizadores a acompanhar as suas finanças, gerir transações, definir objetivos e obter uma visão mais clara da sua situação financeira.
+            </p>
+
+            <div class="project-card__tags" id="featuredTags">
+              <span class="badge">Next.js</span>
+              <span class="badge">TypeScript</span>
+              <span class="badge">Prisma</span>
+              <span class="badge">Supabase</span>
+              <span class="badge">Tailwind CSS</span>
+            </div>
+
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 0.5rem;">
+              <button class="btn btn--primary open-modal-btn" data-id="finance-flow">
+                <span data-i18n="projectBtnWatch">Ver Detalhes do Projeto</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal de Detalhes do Projeto (Carrossel Automático Continuo das Telas) -->
+  <div class="modal" id="projectModal">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__box">
+      <button class="modal__close" id="modalClose" aria-label="Fechar modal">✕</button>
+
+      <!-- Slider de Imagens Rodando Automaticamente -->
+      <div class="modal-carousel-wrapper">
+        <img class="modal__img" id="modalImage" src="assets/images/financeflow.png" alt="Tela do FinanceFlow" />
+        <div class="carousel-dots" id="modalCarouselDots"></div>
+      </div>
+
+      <h3 class="modal__title" id="modalTitle">FinanceFlow</h3>
+      <p class="modal__subtitle" id="modalSubtitle">MicroSaaS de gestão financeira</p>
+      <p class="modal__desc" id="modalDesc"></p>
+
+      <div class="project-card__tags" id="modalTags" style="margin-bottom: 1.5rem;"></div>
+
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        <a class="btn btn--primary" id="modalDemoLink" href="#" target="_blank" rel="noopener">
+          <span data-i18n="projectBtnDemo">Ver projeto →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section Feedback (+100 Avaliações Estilo Google) -->
+  <section id="feedback" class="section">
+    <div class="container">
+      <h2 class="section__title" data-i18n="feedbackTitle">Feedback</h2>
+      <p class="section__subtitle" data-i18n="feedbackSubtitle">Avaliações de utilizadores sobre a experiência com o FinanceFlow</p>
+
+      <div class="feedback-marquee-wrapper">
+        <div class="feedback-marquee-track" id="feedbackMarqueeTrack">
+          <!-- Renderizado dinamicamente pelo JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Entre em Contato -->
+  <section id="contato" class="section">
+    <div class="container">
+      <h2 class="section__title" data-i18n="contactTitle">Entre em Contato</h2>
+      <p class="section__subtitle" data-i18n="contactSubtitle">Vamos conversar sobre o desenvolvimento de uma aplicação ou oportunidade</p>
+
+      <div class="contact">
+        <!-- Informações de Contato -->
+        <div class="contact__info card">
+          <h3 class="mini-title" data-i18n="contactInfoTitle">Entre em Contacto</h3>
+
+          <div class="info-list">
+            <div class="info">
+              <span class="info__icon">✉️</span>
+              <div>
+                <div class="info__label" data-i18n="contactEmailLabel">E-mail</div>
+                <div class="info__value" id="infoEmail">matheuszx097@gmail.com</div>
+              </div>
+            </div>
+
+            <div class="info">
+              <span class="info__icon">💬</span>
+              <div>
+                <div class="info__label" data-i18n="contactPhoneLabel">WhatsApp / Telemóvel</div>
+                <div class="info__value" id="infoPhone">+351 924 254 016</div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Formulário de Mensagem -->
+        <form class="contact__form card" id="contactForm" action="#" method="POST">
+          <h3 class="mini-title" data-i18n="contactFormTitle">Envie uma Mensagem</h3>
+
+          <div class="field">
+            <label data-i18n="formNameLabel">Nome Completo *</label>
+            <input id="inputName" name="nome" type="text" placeholder="Digite o seu nome completo" required />
+          </div>
+
+          <div class="field">
+            <label data-i18n="formEmailLabel">Seu E-mail *</label>
+            <input id="inputEmail" name="email" type="email" placeholder="exemplo@empresa.com" required />
+          </div>
+
+          <div class="field">
+            <label data-i18n="formPhoneLabel">Telemóvel / WhatsApp *</label>
+            <input id="inputPhone" name="telefone" type="tel" placeholder="+351 912 345 678" required />
+          </div>
+
+          <div class="field">
+            <label data-i18n="formSubjectLabel">Assunto *</label>
+            <input id="inputSubject" name="assunto" type="text" placeholder="Qual aplicação ou projeto gostaria de desenvolver?" required />
+          </div>
+
+          <div class="field">
+            <label data-i18n="formMessageLabel">Mensagem *</label>
+            <textarea id="inputMessage" name="mensagem" rows="4" placeholder="Conte-me mais sobre a sua ideia ou projeto..." required></textarea>
+          </div>
+
+          <button class="btn btn--primary full" type="submit">
+            <span data-i18n="formSubmitBtn">Enviar Mensagem</span>
+            <span class="sendIcon" aria-hidden="true">↗</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Botão Flutuante Voltar ao Topo -->
+  <button class="to-top" id="toTop" type="button" aria-label="Voltar ao topo">
+    ↑
+  </button>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container">
+      <p><span id="footerBrand">MATHEUS</span> &copy; <span id="currentYear">2026</span>. <span data-i18n="footerRights">Todos os direitos reservados.</span></p>
+    </div>
+  </footer>
+
+  <!-- Scripts JS -->
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
